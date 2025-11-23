@@ -1,14 +1,19 @@
+# Core
 streamlit
 pandas
-google-generativeai
-selenium
 numpy
-torch
 matplotlib
 requests
 bs4
+python-dotenv
+selenium
+
+# ML models (CPU-only)
+torch==2.2.0+cpu -f https://download.pytorch.org/whl/cpu/torch_stable.html
 sentence-transformers==1.2.1
 transformers==4.36.2
-python-dotenv
+
+# Web/API
 fastapi
 uvicorn
+google-generativeai
